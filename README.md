@@ -5,9 +5,9 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=vsbrother&label=Profile%20views&color=0e75b6&style=flat" alt="vsbrother" /> </p>
 
-- 🌱 I’m currently learning **Python**
+- 🌱 I’m currently learning **Software Engineering**
 
-- 💬 Ask me about **Arduino**
+- 💬 Ask me about **Arduino, ESP**
 
 - 📫 How to reach me **vidunasandanitha@gmail.com**
 
